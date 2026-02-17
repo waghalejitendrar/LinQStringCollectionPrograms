@@ -1,0 +1,14 @@
+C:\Users\Jitendra\LinQStringCollectionPrograms\TempRun\bin\Debug\net9.0\TempRun.exe
+C:\Users\Jitendra\LinQStringCollectionPrograms\TempRun\bin\Debug\net9.0\TempRun.deps.json
+C:\Users\Jitendra\LinQStringCollectionPrograms\TempRun\bin\Debug\net9.0\TempRun.runtimeconfig.json
+C:\Users\Jitendra\LinQStringCollectionPrograms\TempRun\bin\Debug\net9.0\TempRun.dll
+C:\Users\Jitendra\LinQStringCollectionPrograms\TempRun\bin\Debug\net9.0\TempRun.pdb
+C:\Users\Jitendra\LinQStringCollectionPrograms\TempRun\obj\Debug\net9.0\TempRun.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Jitendra\LinQStringCollectionPrograms\TempRun\obj\Debug\net9.0\TempRun.AssemblyInfoInputs.cache
+C:\Users\Jitendra\LinQStringCollectionPrograms\TempRun\obj\Debug\net9.0\TempRun.AssemblyInfo.cs
+C:\Users\Jitendra\LinQStringCollectionPrograms\TempRun\obj\Debug\net9.0\TempRun.csproj.CoreCompileInputs.cache
+C:\Users\Jitendra\LinQStringCollectionPrograms\TempRun\obj\Debug\net9.0\TempRun.dll
+C:\Users\Jitendra\LinQStringCollectionPrograms\TempRun\obj\Debug\net9.0\refint\TempRun.dll
+C:\Users\Jitendra\LinQStringCollectionPrograms\TempRun\obj\Debug\net9.0\TempRun.pdb
+C:\Users\Jitendra\LinQStringCollectionPrograms\TempRun\obj\Debug\net9.0\TempRun.genruntimeconfig.cache
+C:\Users\Jitendra\LinQStringCollectionPrograms\TempRun\obj\Debug\net9.0\ref\TempRun.dll
